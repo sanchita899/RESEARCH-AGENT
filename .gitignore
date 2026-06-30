@@ -1,0 +1,7 @@
+.env
+agent_env/
+__pycache__/
+*.pyc
+chroma_store/
+knowledge_graph.gml
+.DS_Store
